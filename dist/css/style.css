@@ -1,93 +1,144 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
 }
 
 body {
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
-    background: linear-gradient(45deg, black, crimson);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
 }
 
 main {
-    background-color: whitesmoke;
-    padding: 20px;
-    border-radius: 15px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-    width: 100%;
-    max-width: 400px;
-    font-weight: bold;
+  background-color: #1f2151;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+  font-weight: bold;
 }
 
 h1 {
-    margin-bottom: 20px;
-    font-size: 28px;
-    padding: 20px;
-    color: black;
+  font-size: 28px;
+  padding: 20px;
+  color: #f1f2f6;
+  text-align: center;
 }
 
 p {
-    margin-top: 15px;
-    margin-bottom: 5px;
+  color: #f1f2f6;
+  margin-top: 15px;
+  margin-bottom: 5px;
 }
 
 form {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .input-group {
-    margin-bottom: 15px;
-    text-align: left;
+  margin-bottom: 15px;
+  text-align: left;
 }
 
 label {
-    margin-bottom: 5px;
-    font-size: 16px;
+  margin-bottom: 5px;
+  font-size: 16px;
 }
 
-input, select {
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 16px;
-    width: 100%;
-    margin-top: 6px;
-    margin-bottom: 6px;
+input,
+select {
+  padding: 8px;
+  border: 1px solid #2f34ab;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.input-container label {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+/* Contêiner só do campo (R$ + input) */
+.input-field {
+  display: flex;
+  align-items: center;
+}
+
+.input-field .rs {
+  background-color: #2f34ab;
+  border: 1px solid #2f34ab;
+  color: #f1f2f6;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+  padding: 8px 10px;
+  font-size: 16px;
+}
+
+.input-field input {
+  padding: 8px;
+  border: 1px solid #7d8dec;
+  border-radius: 0 4px 4px 0;
+  font-size: 16px;
+  width: 100%;
+}
+
+input {
+  border-radius: 0 4px 4px 0;
 }
 
 button {
-    padding: 10px;
-    margin-top: 10px;
-    border-radius: 15px;
-    background-color: crimson;
-    color: white;
-    border: none;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s ease-in-out;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background-color: #2f34ab;
+  color: #f1f2f6;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
 }
 
 button:hover {
-    background-color: #a00d2a;
-    transform: scale(1.05);
+  transform: scale(1.05);
+}
+
+.pg {
+  width: 100%;
+  background: none;
+}
+
+.pg:hover {
+  background: none;
+  transform: none;
 }
 
 #resultado {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 40px;
-    background-color: #e9ecef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  background-color: #e9ecef;
+  color: #1f2151;
 }
 
 @media (max-width: 400px) {
-    main {
-        padding: 15px;
-    }
+  main {
+    padding: 15px;
+  }
 }
